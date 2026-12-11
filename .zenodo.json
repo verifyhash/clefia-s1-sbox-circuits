@@ -1,0 +1,22 @@
+{
+  "title": "CLEFIA S1 S-Box Boolean Circuits: 106 Gates (32 ANDs) and Depth-14..19 AND-Depth-4 Frontier",
+  "upload_type": "software",
+  "description": "<p>Seven exhaustively verified (256/256) straight-line Boolean circuits strictly over {AND, XOR, XNOR} (0 NOT gates, 0 dead gates) implementing the RFC 6114 / ISO/IEC 29192-2 CLEFIA S1 S-box:</p><ul><li><strong>106 gates (32 AND, 54 XOR, 20 XNOR, depth 23, AD=7)</strong> &mdash; smallest total gate count in this release with 32 AND gates via a basis-changing 5-AND GF(2^4) inversion tower and 25-XOR Baur-Strassen output layer.</li><li><strong>AND-depth 4 Pareto frontier:</strong> 108g@d19, 109g@d18, 111g@d17, 112g@d16, 119g@d15 (all 33 ANDs), and 125g@d14 (38 ANDs).</li></ul><p>Includes JSON and SLP files, a zero-dependency Python 3 verifier against RFC 6114 S1 with algebraic equivalence and must-fail mutation controls, and SHA-256 checksums.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "CLEFIA",
+    "CLEFIA S1",
+    "S-box",
+    "Boolean circuit",
+    "straight-line program",
+    "multiplicative complexity",
+    "AND-depth",
+    "RFC 6114"
+  ],
+  "version": "1.0.0"
+}

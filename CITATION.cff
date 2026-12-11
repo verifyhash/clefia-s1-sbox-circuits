@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "CLEFIA S1 S-Box Boolean Circuits: 106 Gates (32 ANDs) & Depth-14..19 AND-Depth-4 Frontier"
+message: "If you use these verified CLEFIA S1 circuits, please cite this release."
+type: software
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/clefia-s1-sbox-circuits"
+url: "https://verifyhash.com"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - CLEFIA
+  - S-box
+  - Boolean circuit
+  - straight-line program
+  - multiplicative complexity
+  - AND-depth
+  - RFC 6114
